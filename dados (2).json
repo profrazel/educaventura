@@ -1,0 +1,733 @@
+{
+  "admin_hash": null,
+  "usuarios": [],
+  "partidas": [],
+  "perguntas": [
+    {
+      "id": "tec-01",
+      "tema": "tecnologia",
+      "dificuldade": "Fácil",
+      "banca": "Estilo Concurso",
+      "enunciado": "No protocolo HTTPS utilizado na navegação segura da web, qual camada adicional é empregada sobre o HTTP para garantir criptografia e autenticidade da comunicação?",
+      "alternativas": [
+        "TLS/SSL (Transport Layer Security)",
+        "FTP (File Transfer Protocol)",
+        "SMTP (Simple Mail Transfer Protocol)",
+        "ICMP (Internet Control Message Protocol)"
+      ],
+      "correta": 0,
+      "explicacao": "O HTTPS encapsula o HTTP dentro do protocolo TLS (sucessor do SSL), criptografando os dados em trânsito e autenticando o servidor por meio de certificados digitais."
+    },
+    {
+      "id": "tec-02",
+      "tema": "tecnologia",
+      "dificuldade": "Médio",
+      "banca": "Estilo CESPE/CEBRASPE",
+      "enunciado": "Em segurança da informação, um ataque que consiste em sequestrar dados ou sistemas por meio de criptografia e exigir pagamento de resgate para liberar o acesso é conhecido como:",
+      "alternativas": [
+        "Phishing",
+        "Ransomware",
+        "DDoS",
+        "Spyware"
+      ],
+      "correta": 1,
+      "explicacao": "Ransomware (de \"ransom\", resgate) bloqueia o acesso a arquivos ou sistemas via criptografia forte e cobra pagamento, geralmente em criptomoedas, pela chave de decifragem."
+    },
+    {
+      "id": "tec-03",
+      "tema": "tecnologia",
+      "dificuldade": "Médio",
+      "banca": "Estilo FGV",
+      "enunciado": "Qual comando da linguagem SQL é utilizado especificamente para filtrar grupos já agregados por uma cláusula GROUP BY?",
+      "alternativas": [
+        "WHERE",
+        "ORDER BY",
+        "HAVING",
+        "DISTINCT"
+      ],
+      "correta": 2,
+      "explicacao": "A cláusula WHERE filtra linhas antes do agrupamento, enquanto HAVING filtra os grupos resultantes após a execução de funções de agregação como COUNT, SUM ou AVG."
+    },
+    {
+      "id": "tec-04",
+      "tema": "tecnologia",
+      "dificuldade": "Difícil",
+      "banca": "Estilo FCC",
+      "enunciado": "Em algoritmos e estruturas de dados, qual é a complexidade de tempo assintótica no pior caso da busca binária em um vetor ordenado com n elementos?",
+      "alternativas": [
+        "O(1)",
+        "O(n)",
+        "O(log n)",
+        "O(n log n)"
+      ],
+      "correta": 2,
+      "explicacao": "A busca binária reduz o espaço de procura pela metade a cada comparação, resultando em no máximo ⌊log₂(n)⌋ + 1 passos, ou seja, complexidade O(log n)."
+    },
+    {
+      "id": "tec-05",
+      "tema": "tecnologia",
+      "dificuldade": "Fácil",
+      "banca": "Estilo Concurso",
+      "enunciado": "Na tríade clássica da segurança da informação (CID), o princípio que assegura que a informação não foi alterada de forma não autorizada durante seu armazenamento ou transmissão é a:",
+      "alternativas": [
+        "Confidencialidade",
+        "Disponibilidade",
+        "Integridade",
+        "Elasticidade"
+      ],
+      "correta": 2,
+      "explicacao": "A Integridade garante a exatidão e completude dos dados contra modificações indevidas, sendo frequentemente verificada por funções de hash criptográfico."
+    },
+    {
+      "id": "tec-06",
+      "tema": "tecnologia",
+      "dificuldade": "Médio",
+      "banca": "Estilo ENEM",
+      "enunciado": "De acordo com a Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018), dados pessoais referentes à origem racial, convicção religiosa, saúde ou biometria são classificados como:",
+      "alternativas": [
+        "Dados anonimizados",
+        "Dados pessoais sensíveis",
+        "Dados públicos irrestritos",
+        "Metadados operacionais"
+      ],
+      "correta": 1,
+      "explicacao": "O art. 5º, II da LGPD define esses atributos como dados pessoais sensíveis, que exigem hipóteses legais mais rígidas e maior rigor de segurança para seu tratamento."
+    },
+    {
+      "id": "tec-07",
+      "tema": "tecnologia",
+      "dificuldade": "Fácil",
+      "banca": "Estilo Concurso",
+      "enunciado": "Qual serviço da internet tem como função principal traduzir nomes de domínio legíveis por humanos (como exemplo.gov.br) em endereços IP numéricos?",
+      "alternativas": [
+        "DHCP",
+        "DNS",
+        "NAT",
+        "ARP"
+      ],
+      "correta": 1,
+      "explicacao": "O DNS (Domain Name System) funciona como uma \"lista telefônica\" da internet, resolvendo nomes de domínio para os respectivos endereços IPv4 ou IPv6."
+    },
+    {
+      "id": "tec-08",
+      "tema": "tecnologia",
+      "dificuldade": "Difícil",
+      "banca": "Estilo FGV",
+      "enunciado": "Na arquitetura de computadores, qual característica diferencia a memória cache da memória RAM principal (DRAM)?",
+      "alternativas": [
+        "É não volátil e mantém os dados após desligar o computador.",
+        "Tem maior capacidade de armazenamento e custo por gigabyte inferior.",
+        "É mais rápida, menor e fica integrada mais próxima aos núcleos do processador.",
+        "Serve exclusivamente para armazenar o sistema operacional durante o boot."
+      ],
+      "correta": 2,
+      "explicacao": "A cache usa tecnologia SRAM, muito mais veloz que a DRAM e posicionada junto à CPU para reduzir a latência de acesso aos dados e instruções mais frequentes."
+    },
+    {
+      "id": "tec-09",
+      "tema": "tecnologia",
+      "dificuldade": "Médio",
+      "banca": "Estilo CESPE/CEBRASPE",
+      "enunciado": "Em controle de versão com Git, qual comando cria uma cópia local completa de um repositório remoto, incluindo todo o seu histórico de commits?",
+      "alternativas": [
+        "git commit",
+        "git clone",
+        "git merge",
+        "git stash"
+      ],
+      "correta": 1,
+      "explicacao": "O comando git clone baixa o repositório remoto inteiro (arquivos, branches e histórico) para um novo diretório local."
+    },
+    {
+      "id": "tec-10",
+      "tema": "tecnologia",
+      "dificuldade": "Médio",
+      "banca": "Estilo ENEM",
+      "enunciado": "No aprendizado de máquina (Machine Learning), quando um modelo aprende excessivamente os ruídos dos dados de treino e perde capacidade de generalizar para novos dados, ocorre:",
+      "alternativas": [
+        "Underfitting",
+        "Overfitting",
+        "Normalização",
+        "Tokenização"
+      ],
+      "correta": 1,
+      "explicacao": "O overfitting (sobreajuste) acontece quando o modelo \"decora\" detalhes específicos do conjunto de treinamento, obtendo alto desempenho nele mas baixo acerto em dados inéditos."
+    },
+    {
+      "id": "tec-11",
+      "tema": "tecnologia",
+      "dificuldade": "Difícil",
+      "banca": "Estilo FCC",
+      "enunciado": "Na criptografia assimétrica (como RSA), para enviar uma mensagem confidencial a um destinatário específico, qual chave o remetente deve usar para cifrá-la?",
+      "alternativas": [
+        "A chave privada do remetente",
+        "A chave pública do destinatário",
+        "A chave privada do destinatário",
+        "Uma chave simétrica publicada em DNS"
+      ],
+      "correta": 1,
+      "explicacao": "Para garantir confidencialidade, cifra-se com a chave pública do destinatário; assim, apenas ele conseguirá decifrar o conteúdo usando sua chave privada correspondente."
+    },
+    {
+      "id": "tec-12",
+      "tema": "tecnologia",
+      "dificuldade": "Fácil",
+      "banca": "Estilo Concurso",
+      "enunciado": "Qual tipo de estrutura de dados segue rigorosamente a regra LIFO (Last In, First Out — o último a entrar é o primeiro a sair)?",
+      "alternativas": [
+        "Fila (Queue)",
+        "Pilha (Stack)",
+        "Árvore B",
+        "Tabela Hash"
+      ],
+      "correta": 1,
+      "explicacao": "Na pilha (Stack), inserções e remoções acontecem no mesmo extremo (topo), seguindo o princípio LIFO, como na pilha de chamadas de funções e no comando Desfazer."
+    },
+    {
+      "id": "ger-01",
+      "tema": "gerais",
+      "dificuldade": "Fácil",
+      "banca": "Estilo Concurso",
+      "enunciado": "Segundo a Constituição Federal de 1988, quais são os cinco fundamentos da República Federativa do Brasil listados no artigo 1º?",
+      "alternativas": [
+        "Soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa, e pluralismo político.",
+        "Liberdade, igualdade, fraternidade, segurança pública e reforma agrária.",
+        "Soberania, voto censitário, independência judicial, federação e parlamentarismo.",
+        "Ordem, progresso, paz armada, comércio exterior e neutralidade diplomática."
+      ],
+      "correta": 0,
+      "explicacao": "O mnemônico tradicional \"SO-CI-DI-VA-PLU\" ajuda a lembrar os fundamentos do art. 1º: Soberania, Cidadania, Dignidade da pessoa humana, Valores sociais do trabalho/livre iniciativa e Pluralismo político."
+    },
+    {
+      "id": "ger-02",
+      "tema": "gerais",
+      "dificuldade": "Médio",
+      "banca": "Estilo ENEM",
+      "enunciado": "Qual bioma brasileiro, considerado um dos hotspots mundiais de biodiversidade, apresenta vegetação marcada por árvores de troncos retorcidos e é conhecido como o \"berço das águas\" por abrigar nascentes de grandes bacias hidrográficas?",
+      "alternativas": [
+        "Pampa",
+        "Caatinga",
+        "Cerrado",
+        "Pantanal"
+      ],
+      "correta": 2,
+      "explicacao": "O Cerrado ocupa cerca de 23% do território nacional e alimenta bacias como a do São Francisco, Tocantins-Araguaia e Paraná, sendo estratégico para o regime hídrico do Brasil."
+    },
+    {
+      "id": "ger-03",
+      "tema": "gerais",
+      "dificuldade": "Médio",
+      "banca": "Estilo ENEM",
+      "enunciado": "O Acordo de Paris (2015), firmado no âmbito da Convenção-Quadro das Nações Unidas sobre Mudança do Clima, tem como meta principal:",
+      "alternativas": [
+        "Eliminar imediatamente todo o comércio internacional de petróleo até 2025.",
+        "Limitar o aumento da temperatura média global bem abaixo de 2 °C acima dos níveis pré-industriais, buscando esforços para 1,5 °C.",
+        "Proibir o uso de energia nuclear em países desenvolvidos.",
+        "Substituir a ONU por um tribunal climático com poder militar."
+      ],
+      "correta": 1,
+      "explicacao": "Cada país signatário apresenta suas Contribuições Nacionalmente Determinadas (NDCs) para reduzir emissões de gases de efeito estufa e conter o aquecimento abaixo de 2 °C (preferencialmente 1,5 °C)."
+    },
+    {
+      "id": "ger-04",
+      "tema": "gerais",
+      "dificuldade": "Fácil",
+      "banca": "Estilo Concurso",
+      "enunciado": "A transferência da capital do Brasil do Rio de Janeiro para Brasília, inaugurada em 21 de abril de 1960, ocorreu durante o governo de qual presidente?",
+      "alternativas": [
+        "Getúlio Vargas",
+        "Juscelino Kubitschek",
+        "Jânio Quadros",
+        "Eurico Gaspar Dutra"
+      ],
+      "correta": 1,
+      "explicacao": "Brasília foi a meta-síntese do Plano de Metas de Juscelino Kubitschek (\"50 anos em 5\"), com projeto urbanístico de Lúcio Costa e arquitetura de Oscar Niemeyer."
+    },
+    {
+      "id": "ger-05",
+      "tema": "gerais",
+      "dificuldade": "Difícil",
+      "banca": "Estilo ENEM",
+      "enunciado": "Na História do Brasil, a chamada \"Política do Café com Leite\" durante a Primeira República (1889–1930) caracterizou-se por:",
+      "alternativas": [
+        "Aliança comercial entre Brasil e Argentina para exportação de laticínios.",
+        "Alternância e articulação política entre as oligarquias de São Paulo e Minas Gerais no controle da presidência.",
+        "Substituição imediata da cafeicultura pela industrialização pesada no Nordeste.",
+        "Abolição do voto aberto e instauração do voto feminino obrigatório."
+      ],
+      "correta": 1,
+      "explicacao": "Apoiadas pelo coronelismo e pela Política dos Governadores, as elites agrárias paulista (café) e mineira (gado/leite) hegemonizaram a sucessão presidencial na República Oligárquica."
+    },
+    {
+      "id": "ger-06",
+      "tema": "gerais",
+      "dificuldade": "Médio",
+      "banca": "Estilo FGV",
+      "enunciado": "Na geopolítica contemporânea, qual é o objetivo central do bloco BRICS (originalmente Brasil, Rússia, Índia, China e África do Sul)?",
+      "alternativas": [
+        "Criar uma aliança militar coletiva nos moldes da OTAN.",
+        "Ampliar a cooperação econômica e política entre grandes economias emergentes, defendendo maior multipolaridade global.",
+        "Substituir a União Europeia no controle do espaço Schengen.",
+        "Estabelecer fronteiras abertas e passaporte único obrigatório entre todos os continentes."
+      ],
+      "correta": 1,
+      "explicacao": "O BRICS não é uma aliança militar, mas um fórum de articulação de economias emergentes que busca fortalecer o comércio, o financiamento de infraestrutura (NDB) e a reforma de organismos multilaterais."
+    },
+    {
+      "id": "ger-07",
+      "tema": "gerais",
+      "dificuldade": "Fácil",
+      "banca": "Estilo Concurso",
+      "enunciado": "No ordenamento jurídico brasileiro, qual órgão do Poder Judiciário tem como função precípua a guarda da Constituição Federal?",
+      "alternativas": [
+        "Superior Tribunal de Justiça (STJ)",
+        "Supremo Tribunal Federal (STF)",
+        "Tribunal de Contas da União (TCU)",
+        "Ministério Público Federal (MPF)"
+      ],
+      "correta": 1,
+      "explicacao": "Conforme o art. 102 da Constituição de 1988, compete ao Supremo Tribunal Federal (STF) a guarda da Constituição. Já o STJ uniformiza a interpretação da legislação infraconstitucional."
+    },
+    {
+      "id": "ger-08",
+      "tema": "gerais",
+      "dificuldade": "Médio",
+      "banca": "Estilo ENEM",
+      "enunciado": "O fenômeno demográfico conhecido como \"bônus demográfico\" ocorre quando:",
+      "alternativas": [
+        "A população idosa supera numericamente a população jovem em idade escolar.",
+        "A proporção de pessoas em idade ativa (potencialmente produtiva) é maior que a soma de crianças e idosos dependentes.",
+        "A taxa de fecundidade aumenta acima de cinco filhos por mulher.",
+        "O país deixa de registrar qualquer fluxo migratório interno."
+      ],
+      "correta": 1,
+      "explicacao": "Com a queda da natalidade e antes do forte envelhecimento populacional, cria-se uma janela de oportunidade em que a razão de dependência é baixa, favorecendo poupança e crescimento se houver investimento em educação e emprego."
+    },
+    {
+      "id": "ger-09",
+      "tema": "gerais",
+      "dificuldade": "Difícil",
+      "banca": "Estilo CESPE/CEBRASPE",
+      "enunciado": "A Semana de Arte Moderna de 1922, realizada no Theatro Municipal de São Paulo, representou para a cultura brasileira:",
+      "alternativas": [
+        "O retorno estético rigoroso ao Parnasianismo e ao academicismo europeu.",
+        "A defesa de uma arte brasileira autônoma, que rompia com padrões acadêmicos tradicionais e valorizava a língua falada e temas nacionais.",
+        "O início oficial do movimento barroco mineiro na escultura.",
+        "A proibição de influências vanguardistas como o Cubismo e o Futurismo."
+      ],
+      "correta": 1,
+      "explicacao": "O Modernismo de 1922 propôs liberdade formal, crítica ao passadismo acadêmico e redescoberta criativa da identidade cultural brasileira."
+    },
+    {
+      "id": "ger-10",
+      "tema": "gerais",
+      "dificuldade": "Fácil",
+      "banca": "Estilo Concurso",
+      "enunciado": "Qual organismo especializado da ONU tem sede em Genebra e lidera ações internacionais de saúde pública, vigilância epidemiológica e diretrizes sanitárias?",
+      "alternativas": [
+        "UNESCO",
+        "OMS (Organização Mundial da Saúde)",
+        "OIT",
+        "OMC"
+      ],
+      "correta": 1,
+      "explicacao": "A OMS (Organização Mundial da Saúde) coordena respostas globais a epidemias, padrões de saúde e cooperação científica internacional."
+    },
+    {
+      "id": "ger-11",
+      "tema": "gerais",
+      "dificuldade": "Médio",
+      "banca": "Estilo ENEM",
+      "enunciado": "O fenômeno climático chamado \"ilha de calor urbana\" está diretamente associado a qual característica das grandes metrópoles?",
+      "alternativas": [
+        "Excesso de áreas verdes preservadas e rios despoluídos nos centros urbanos.",
+        "Alta concentração de asfalto, concreto, baixa arborização e emissão térmica de veículos e indústrias.",
+        "Aumento da altitude média das cidades em relação ao nível do mar.",
+        "Substituição da energia elétrica pela energia eólica residencial."
+      ],
+      "correta": 1,
+      "explicacao": "Materiais impermeáveis e escuros absorvem e irradiam mais calor, enquanto a falta de vegetação reduz a evapotranspiração, elevando a temperatura dos centros urbanos frente às áreas periféricas."
+    },
+    {
+      "id": "ger-12",
+      "tema": "gerais",
+      "dificuldade": "Difícil",
+      "banca": "Estilo FGV",
+      "enunciado": "No campo da administração pública brasileira (art. 37 da CF/88), quais são os cinco princípios expressos que regem a atuação da Administração Pública direta e indireta?",
+      "alternativas": [
+        "Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência.",
+        "Hierarquia, Celeridade, Lucratividade, Sigilo e Estabilidade.",
+        "Autonomia, Razoabilidade, Discrição, Oneração e Exclusividade.",
+        "Igualdade, Ampla defesa, Inércia, Jurisdição e Gratuidade."
+      ],
+      "correta": 0,
+      "explicacao": "Conhecidos pela sigla LIMPE, os princípios expressos do art. 37, caput, são: Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência (incluído pela EC nº 19/1998)."
+    },
+    {
+      "id": "mat-01",
+      "tema": "matematica",
+      "dificuldade": "Fácil",
+      "banca": "Estilo ENEM",
+      "enunciado": "Um capital de R$ 2.000,00 é aplicado em regime de juros compostos à taxa de 10% ao mês durante 2 meses. Qual será o montante final ao término da aplicação?",
+      "alternativas": [
+        "R$ 2.200,00",
+        "R$ 2.400,00",
+        "R$ 2.420,00",
+        "R$ 2.440,00"
+      ],
+      "correta": 2,
+      "explicacao": "Nos juros compostos: M = C · (1 + i)ᵗ = 2000 · (1,10)² = 2000 · 1,21 = R$ 2.420,00. O acréscimo de R$ 20,00 sobre os juros simples corresponde aos \"juros sobre juros\"."
+    },
+    {
+      "id": "mat-02",
+      "tema": "matematica",
+      "dificuldade": "Fácil",
+      "banca": "Estilo Concurso",
+      "enunciado": "No lançamento simultâneo de dois dados honestos de 6 faces (numeradas de 1 a 6), qual é a probabilidade de que a soma dos resultados obtidos seja igual a 7?",
+      "alternativas": [
+        "1/12",
+        "1/6",
+        "1/5",
+        "7/36"
+      ],
+      "correta": 1,
+      "explicacao": "O espaço amostral tem 6 × 6 = 36 resultados possíveis. Os pares cuja soma é 7 são (1,6), (2,5), (3,4), (4,3), (5,2) e (6,1) — total de 6 casos. Logo, P = 6/36 = 1/6."
+    },
+    {
+      "id": "mat-03",
+      "tema": "matematica",
+      "dificuldade": "Médio",
+      "banca": "Estilo ENEM",
+      "enunciado": "Um produto sofre um aumento de 20% e, na semana seguinte, recebe um desconto de 20% sobre o novo preço. Em relação ao preço original, o valor final apresenta:",
+      "alternativas": [
+        "Retorno exato ao valor original (0% de variação).",
+        "Redução de 4%.",
+        "Aumento de 4%.",
+        "Redução de 2%."
+      ],
+      "correta": 1,
+      "explicacao": "Aplicando os fatores multiplicativos: 1,20 × 0,80 = 0,96. Isso equivale a 96% do preço original, ou seja, uma redução líquida de 4%."
+    },
+    {
+      "id": "mat-04",
+      "tema": "matematica",
+      "dificuldade": "Fácil",
+      "banca": "Estilo Concurso",
+      "enunciado": "Em uma progressão aritmética (PA) cujo primeiro termo é 5 e cuja razão é 4, qual é o 12º termo dessa sequência?",
+      "alternativas": [
+        "45",
+        "48",
+        "49",
+        "53"
+      ],
+      "correta": 2,
+      "explicacao": "Pela fórmula do termo geral da PA: a₁₂ = a₁ + (12 − 1) · r = 5 + 11 · 4 = 5 + 44 = 49."
+    },
+    {
+      "id": "mat-05",
+      "tema": "matematica",
+      "dificuldade": "Médio",
+      "banca": "Estilo FCC",
+      "enunciado": "Se 6 máquinas idênticas produzem 360 peças em 4 horas de operação contínua, quantas peças serão produzidas por 10 dessas máquinas operando por 6 horas?",
+      "alternativas": [
+        "720 peças",
+        "800 peças",
+        "900 peças",
+        "1.080 peças"
+      ],
+      "correta": 2,
+      "explicacao": "A produção por máquina-hora é 360 / (6 × 4) = 15 peças. Com 10 máquinas por 6 horas (60 máquinas-hora), temos 60 × 15 = 900 peças."
+    },
+    {
+      "id": "mat-06",
+      "tema": "matematica",
+      "dificuldade": "Médio",
+      "banca": "Estilo ENEM",
+      "enunciado": "Um reservatório cilíndrico reto possui raio da base igual a 3 cm e altura igual a 10 cm. Adotando π ≈ 3,14, qual é o volume aproximado desse cilindro?",
+      "alternativas": [
+        "94,2 cm³",
+        "188,4 cm³",
+        "282,6 cm³",
+        "314,0 cm³"
+      ],
+      "correta": 2,
+      "explicacao": "O volume do cilindro é V = π · r² · h = 3,14 · 3² · 10 = 3,14 · 90 = 282,6 cm³."
+    },
+    {
+      "id": "mat-07",
+      "tema": "matematica",
+      "dificuldade": "Difícil",
+      "banca": "Estilo FGV",
+      "enunciado": "Dada a função quadrática f(x) = −x² + 6x − 5, qual é o valor máximo assumido por f(x) no conjunto dos números reais?",
+      "alternativas": [
+        "3",
+        "4",
+        "5",
+        "9"
+      ],
+      "correta": 1,
+      "explicacao": "Como a = −1 < 0, a parábola tem concavidade para baixo. O vértice ocorre em xᵥ = −b / (2a) = −6 / (−2) = 3. Substituindo: f(3) = −9 + 18 − 5 = 4."
+    },
+    {
+      "id": "mat-08",
+      "tema": "matematica",
+      "dificuldade": "Médio",
+      "banca": "Estilo Concurso",
+      "enunciado": "Uma equipe de projetos precisa formar uma comissão com 3 representantes distintos escolhidos entre 6 candidatos. Quantas comissões diferentes podem ser formadas?",
+      "alternativas": [
+        "15",
+        "18",
+        "20",
+        "120"
+      ],
+      "correta": 2,
+      "explicacao": "A ordem dos escolhidos não importa, então usamos combinação simples: C(6,3) = (6 × 5 × 4) / (3 × 2 × 1) = 120 / 6 = 20 comissões."
+    },
+    {
+      "id": "mat-09",
+      "tema": "matematica",
+      "dificuldade": "Fácil",
+      "banca": "Estilo ENEM",
+      "enunciado": "Considere as notas obtidas por um estudante em sete avaliações: 12, 7, 19, 4, 15, 9 e 22. Qual é a mediana desse conjunto de dados?",
+      "alternativas": [
+        "9",
+        "12",
+        "12,6",
+        "15"
+      ],
+      "correta": 1,
+      "explicacao": "Primeiro ordenamos os valores em ordem crescente: {4, 7, 9, 12, 15, 19, 22}. Como há 7 termos (ímpar), a mediana é o elemento central (4ª posição): 12."
+    },
+    {
+      "id": "mat-10",
+      "tema": "matematica",
+      "dificuldade": "Difícil",
+      "banca": "Estilo Concurso",
+      "enunciado": "Sabendo que log₂(x − 1) = 4, qual é o valor real de x que satisfaz essa equação logarítmica?",
+      "alternativas": [
+        "9",
+        "15",
+        "16",
+        "17"
+      ],
+      "correta": 3,
+      "explicacao": "Aplicando a definição de logaritmo: x − 1 = 2⁴ = 16 ⇒ x = 16 + 1 = 17 (atendendo à condição de existência x > 1)."
+    },
+    {
+      "id": "mat-11",
+      "tema": "matematica",
+      "dificuldade": "Médio",
+      "banca": "Estilo ENEM",
+      "enunciado": "Em um mapa elaborado na escala 1:250.000, a distância em linha reta entre duas cidades mede 8 cm. Qual é a distância real correspondente entre elas?",
+      "alternativas": [
+        "2 km",
+        "12 km",
+        "20 km",
+        "200 km"
+      ],
+      "correta": 2,
+      "explicacao": "Multiplicamos 8 cm × 250.000 = 2.000.000 cm. Como 1 km = 100.000 cm, dividimos 2.000.000 / 100.000 = 20 km."
+    },
+    {
+      "id": "mat-12",
+      "tema": "matematica",
+      "dificuldade": "Difícil",
+      "banca": "Estilo FGV",
+      "enunciado": "Um prêmio de R$ 900,00 será dividido entre três vencedores em partes diretamente proporcionais a 2, 3 e 4. Quanto receberá o vencedor que ficar com a maior parte?",
+      "alternativas": [
+        "R$ 300,00",
+        "R$ 360,00",
+        "R$ 400,00",
+        "R$ 450,00"
+      ],
+      "correta": 2,
+      "explicacao": "A soma das partes proporcionais é 2 + 3 + 4 = 9. A constante de proporcionalidade é k = 900 / 9 = 100. Assim, a maior parte vale 4 × 100 = R$ 400,00."
+    },
+    {
+      "id": "sau-01",
+      "tema": "saude",
+      "dificuldade": "Fácil",
+      "banca": "Estilo Concurso",
+      "enunciado": "De acordo com a Lei nº 8.080/1990, quais são os três princípios doutrinários fundamentais do Sistema Único de Saúde (SUS)?",
+      "alternativas": [
+        "Universalidade, Integralidade e Equidade.",
+        "Lucratividade, Regionalização e Privatização.",
+        "Exclusividade, Coparticipação e Centralização.",
+        "Especialização, Meritocracia e Anonimato."
+      ],
+      "correta": 0,
+      "explicacao": "A Universalidade garante acesso a todos; a Integralidade assegura atendimento completo (prevenção, cura e reabilitação); e a Equidade trata desigualmente os desiguais para reduzir injustiças sociais."
+    },
+    {
+      "id": "sau-02",
+      "tema": "saude",
+      "dificuldade": "Médio",
+      "banca": "Estilo ENEM",
+      "enunciado": "Qual é a principal diferença biológica entre a imunização proporcionada por uma vacina e aquela conferida por um soro terapêutico?",
+      "alternativas": [
+        "A vacina contém anticorpos prontos para ação imediata; o soro estimula memória celular.",
+        "A vacina contém antígenos que induzem imunidade ativa e memória imunológica; o soro fornece anticorpos prontos (imunidade passiva).",
+        "Ambos atuam apenas contra doenças genéticas não infecciosas.",
+        "O soro oferece proteção vitalícia, enquanto a vacina dura apenas algumas horas."
+      ],
+      "correta": 1,
+      "explicacao": "Vacinas estimulam o próprio organismo a produzir anticorpos e células de memória (prevenção ativa). Já o soro é usado em emergências (como picada de cobra), entregando anticorpos prontos para neutralização rápida."
+    },
+    {
+      "id": "sau-03",
+      "tema": "saude",
+      "dificuldade": "Fácil",
+      "banca": "Estilo ENEM",
+      "enunciado": "A hipertensão arterial sistêmica é chamada frequentemente de \"doença silenciosa\" porque:",
+      "alternativas": [
+        "Só atinge pessoas com idade superior a 85 anos.",
+        "Costuma não apresentar sintomas claros nas fases iniciais, exigindo aferição regular da pressão.",
+        "É transmitida exclusivamente pelo ar em ambientes fechados.",
+        "Não tem nenhuma relação com alimentação ou prática de atividade física."
+      ],
+      "correta": 1,
+      "explicacao": "Muitas pessoas convivem com pressão elevada sem sentir dor de cabeça ou tontura, aumentando silenciosamente o risco de AVC, infarto e insuficiência renal."
+    },
+    {
+      "id": "sau-04",
+      "tema": "saude",
+      "dificuldade": "Médio",
+      "banca": "Estilo Concurso",
+      "enunciado": "No metabolismo humano da glicose, qual hormônio secretado pelas células beta do pâncreas promove a redução da glicemia ao facilitar a entrada de glicose nas células?",
+      "alternativas": [
+        "Glucagon",
+        "Adrenalina",
+        "Insulina",
+        "Cortisol"
+      ],
+      "correta": 2,
+      "explicacao": "A insulina reduz a glicose circulante no sangue estimulando sua captação pelos músculos e fígado. O glucagon tem efeito antagônico, elevando a glicemia no jejum."
+    },
+    {
+      "id": "sau-05",
+      "tema": "saude",
+      "dificuldade": "Fácil",
+      "banca": "Estilo ENEM",
+      "enunciado": "Segundo a Organização Mundial da Saúde (OMS), qual é a recomendação mínima semanal de atividade física aeróbica de intensidade moderada para adultos saudáveis?",
+      "alternativas": [
+        "30 minutos por semana",
+        "60 minutos por semana",
+        "150 a 300 minutos por semana",
+        "600 minutos por semana"
+      ],
+      "correta": 2,
+      "explicacao": "A diretriz da OMS recomenda de 150 a 300 minutos semanais de atividade moderada (ou 75 a 150 min vigorosa), além de fortalecimento muscular em pelo menos 2 dias."
+    },
+    {
+      "id": "sau-06",
+      "tema": "saude",
+      "dificuldade": "Difícil",
+      "banca": "Estilo ENEM",
+      "enunciado": "No Guia Alimentar para a População Brasileira (Ministério da Saúde), qual regra de ouro sintetiza a orientação central para escolhas saudáveis no dia a dia?",
+      "alternativas": [
+        "Substituir todas as refeições principais por suplementos líquidos industrializados.",
+        "Preferir sempre alimentos in natura ou minimamente processados e preparações culinárias a alimentos ultraprocessados.",
+        "Evitar completamente o consumo de grãos, frutas e hortaliças.",
+        "Consumir exclusivamente produtos marcados como \"light\" ou \"zero gordura\"."
+      ],
+      "correta": 1,
+      "explicacao": "O Guia classifica os alimentos pelo grau de processamento (classificação NOVA), desaconselhando ultraprocessados ricos em sódio, açúcares livres, gorduras saturadas e aditivos."
+    },
+    {
+      "id": "sau-07",
+      "tema": "saude",
+      "dificuldade": "Médio",
+      "banca": "Estilo Concurso",
+      "enunciado": "Em saúde ocupacional e saúde mental, a Síndrome de Burnout (CID-11: QD85) é oficialmente definida como um fenômeno ligado diretamente ao:",
+      "alternativas": [
+        "Estresse crônico no ambiente de trabalho que não foi gerenciado com sucesso.",
+        "Uso prolongado de antibióticos de amplo espectro.",
+        "Deficit nutricional agudo de vitamina D na infância.",
+        "Processo normal de envelhecimento articular dos joelhos."
+      ],
+      "correta": 0,
+      "explicacao": "O burnout caracteriza-se por exaustão emocional/física, distanciamento mental ou cinismo em relação ao trabalho e queda de eficácia profissional."
+    },
+    {
+      "id": "sau-08",
+      "tema": "saude",
+      "dificuldade": "Difícil",
+      "banca": "Estilo ENEM",
+      "enunciado": "Na fisiologia do sono humano, a exposição intensa à luz azul de telas de smartphones pouco antes de dormir prejudica o início do sono principalmente porque:",
+      "alternativas": [
+        "Aumenta drasticamente a temperatura corporal até causar febre.",
+        "Suprime a liberação de melatonina pela glândula pineal, sinalizando ao cérebro que ainda é dia.",
+        "Bloqueia a absorção de oxigênio nos alvéolos pulmonares.",
+        "Impede a digestão de proteínas no estômago durante a madrugada."
+      ],
+      "correta": 1,
+      "explicacao": "Células ganglionares da retina detectam luz azul e inibem a secreção de melatonina, atrasando o ciclo circadiano e reduzindo a qualidade do sono profundo e REM."
+    },
+    {
+      "id": "sau-09",
+      "tema": "saude",
+      "dificuldade": "Fácil",
+      "banca": "Estilo Concurso",
+      "enunciado": "A transmissão dos vírus da dengue, chikungunya e zika ocorre predominantemente por meio da picada de fêmeas infectadas do mosquito:",
+      "alternativas": [
+        "Anopheles darlingi",
+        "Aedes aegypti",
+        "Lutzomyia longipalpis",
+        "Triatoma infestans"
+      ],
+      "correta": 1,
+      "explicacao": "O Aedes aegypti se reproduz principalmente em água parada limpa ou pouco poluída, sendo o controle mecânico de criadouros a medida preventiva central."
+    },
+    {
+      "id": "sau-10",
+      "tema": "saude",
+      "dificuldade": "Médio",
+      "banca": "Estilo ENEM",
+      "enunciado": "O uso indiscriminado e sem prescrição de antibióticos favorece o surgimento de \"superbactérias\" resistentes devido a qual mecanismo evolutivo?",
+      "alternativas": [
+        "As bactérias mudam seu DNA intencionalmente para se defender do remédio.",
+        "Seleção natural: bactérias que já possuíam mutações de resistência sobrevivem e se multiplicam.",
+        "Os antibióticos se transformam em nutrientes para os vírus.",
+        "O sistema imunológico deixa de reconhecer todas as células sanguíneas."
+      ],
+      "correta": 1,
+      "explicacao": "Por seleção natural darwiniana, o antibiótico elimina as cepas sensíveis e favorece a proliferação das bactérias previamente portadoras de genes de resistência."
+    },
+    {
+      "id": "sau-11",
+      "tema": "saude",
+      "dificuldade": "Médio",
+      "banca": "Estilo Concurso",
+      "enunciado": "A vitamina D, essencial para a absorção intestinal de cálcio e mineralização óssea, é sintetizada naturalmente pela pele humana principalmente sob ação da:",
+      "alternativas": [
+        "Radiação infravermelha artificial",
+        "Radiação ultravioleta B (UVB) solar",
+        "Inalação de vapor d’água",
+        "Exposição prolongada a campos magnéticos"
+      ],
+      "correta": 1,
+      "explicacao": "A luz solar UVB converte o precursor 7-dehidrocolesterol na pele em pré-vitamina D3, sendo importante equilibrar exposição solar moderada e proteção dermatológica."
+    },
+    {
+      "id": "sau-12",
+      "tema": "saude",
+      "dificuldade": "Difícil",
+      "banca": "Estilo ENEM",
+      "enunciado": "No sistema cardiovascular, qual é a diferença estrutural e funcional correta entre artérias e veias na circulação sistêmica?",
+      "alternativas": [
+        "Artérias carregam sempre sangue rico em gás carbônico; veias carregam apenas oxigênio.",
+        "Artérias levam sangue para fora do coração (com paredes mais espessas e elásticas); veias trazem o sangue de volta ao coração e possuem válvulas.",
+        "Veias suportam pressão sanguínea mais alta que a artéria aorta.",
+        "Artérias existem somente nos membros inferiores."
+      ],
+      "correta": 1,
+      "explicacao": "Artérias suportam alta pressão ao ejetar sangue do coração; veias conduzem sangue de retorno em baixa pressão e utilizam válvulas internas para evitar refluxo."
+    }
+  ],
+  "rankings": {
+    "tecnologia": [],
+    "gerais": [],
+    "matematica": [],
+    "saude": []
+  }
+}
